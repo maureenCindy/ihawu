@@ -11,7 +11,7 @@ plugins {
 dependencies {
     api(project(":ihawu-core"))
     api("com.fasterxml.jackson.core:jackson-databind:2.22.1")
-    api("org.slf4j:slf4j-api:2.0.18")
+    api("org.slf4j:slf4j-api:2.0.20")
     implementation(kotlin("reflect"))
     testImplementation(kotlin("test"))
     // No logging binding dependency: test sources provide an in-memory SLF4JServiceProvider
